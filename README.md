@@ -63,7 +63,7 @@ Face-Recognition-System/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/Face-Recognition-System.git
+git clone https://github.com/Vachankumar/Face-Recognition-System.git
 ```
 
 ### 2. Install Required Libraries
